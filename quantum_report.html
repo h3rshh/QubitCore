@@ -1,0 +1,108 @@
+<html><head><title>Quantum DB Report</title></head><body><h1>Quantum DB Report</h1><h2>Users</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>username</th>
+      <th>role</th>
+      <th>created_at</th>
+      <th>email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Rohan</td>
+      <td>Researcher</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Saiesh</td>
+      <td>Student</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Harsh</td>
+      <td>Admin</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>None</td>
+    </tr>
+  </tbody>
+</table><h2>Circuits</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>name</th>
+      <th>description</th>
+      <th>created_at</th>
+      <th>user_id</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Bell State Circuit</td>
+      <td>Generates entanglement</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Simple Flip Circuit</td>
+      <td>Applies Pauli-X</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Live Demo Circuit</td>
+      <td>Live Demo Circuit</td>
+      <td>2025-11-15 18:43:45</td>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table><h2>Simulations</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>circuit_id</th>
+      <th>backend</th>
+      <th>shots</th>
+      <th>status</th>
+      <th>created_at</th>
+      <th>accuracy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>1</td>
+      <td>Qiskit_Aer</td>
+      <td>1024</td>
+      <td>Completed</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>98.75</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2</td>
+      <td>Qiskit_Aer</td>
+      <td>512</td>
+      <td>Running</td>
+      <td>2025-11-15 18:37:13</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>3</td>
+      <td>AWS_Braket</td>
+      <td>1024</td>
+      <td>Completed</td>
+      <td>2025-11-15 18:44:44</td>
+      <td>89.05</td>
+    </tr>
+  </tbody>
+</table></body></html>

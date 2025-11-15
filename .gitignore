@@ -1,0 +1,63 @@
+# ------------------------
+# Python cache files
+# ------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------
+# Virtual environments
+# ------------------------
+venv/
+env/
+.venv/
+ENV/
+
+# ------------------------
+# Jupyter / IPython
+# ------------------------
+.ipynb_checkpoints/
+
+# ------------------------
+# PyInstaller
+# ------------------------
+*.spec
+dist/
+build/
+
+# ------------------------
+# Logs and temp files
+# ------------------------
+*.log
+*.tmp
+*.temp
+
+# ------------------------
+# OS-level files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# IDE/editor configs
+# ------------------------
+.vscode/
+*.code-workspace
+.idea/
+
+# ------------------------
+# Streamlit settings
+# ------------------------
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ------------------------
+# SQLite WAL files (if DB is updated)
+# ------------------------
+*.db-shm
+*.db-wal
+
+# ------------------------
+# OPTIONAL: Ignore database file
+# Uncomment ONLY if you do NOT want sqlite DB in git
+# quantum.db
